@@ -9,7 +9,7 @@
 
 <!-- LEETCODE-STATS:START -->
 <p align="center">
-  <a href="https://leetcode.com/u/yo5on/"><img src="assets/leetcode-stats.svg" width="620" alt="LeetCode progress for yo5on: 10 solved (Easy 7 of 979, Medium 3 of 2154, Hard 0 of 996)"></a>
+  <a href="https://leetcode.com/u/yo5on/"><img src="assets/leetcode-stats.svg" width="620" alt="LeetCode progress for yo5on: 10 solved (Easy 7 of 978, Medium 3 of 2155, Hard 0 of 996)"></a>
 </p>
 
 <p align="center"><samp>Profile: <a href="https://leetcode.com/u/yo5on/">yo5on</a></samp></p>
